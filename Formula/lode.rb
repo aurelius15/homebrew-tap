@@ -8,7 +8,7 @@
 class Lode < Formula
   desc "Terminal UI for MySQL, MariaDB, PostgreSQL, Redis/Valkey and Kafka"
   homepage "https://github.com/aurelius15/lode"
-  version "0.7.0"
+  version "0.8.0"
   license "MIT"
 
   head do
@@ -18,23 +18,23 @@ class Lode < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/aurelius15/lode/releases/download/v0.7.0/lode_0.7.0_darwin_arm64.tar.gz"
-      sha256 "16975035193d095e124b51eed61a93acbb010b8f197cc2cbb3500fd7cbc3a1ca"
+      url "https://github.com/aurelius15/lode/releases/download/v0.8.0/lode_0.8.0_darwin_arm64.tar.gz"
+      sha256 "1443fb33c1a5a9e172b7253694da67f8a299cdfcef76bfe5f01708f8ba2a71fb"
     end
     on_intel do
-      url "https://github.com/aurelius15/lode/releases/download/v0.7.0/lode_0.7.0_darwin_amd64.tar.gz"
-      sha256 "d1aeba3c5969303d655f7af2faafc0498f0b1dbbf017a455cc34228ae028c7ea"
+      url "https://github.com/aurelius15/lode/releases/download/v0.8.0/lode_0.8.0_darwin_amd64.tar.gz"
+      sha256 "ec363e4d902ea4ad0a82e6f24f54d4bf27772554182f828681bc25a1bba5958f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/aurelius15/lode/releases/download/v0.7.0/lode_0.7.0_linux_arm64.tar.gz"
-      sha256 "23e9119292e195037213d0b3841d762c6eaf6dabe17b6f557693132cb7ebdeef"
+      url "https://github.com/aurelius15/lode/releases/download/v0.8.0/lode_0.8.0_linux_arm64.tar.gz"
+      sha256 "1c0bb4f9b585c878347a1c7588c8e76c3cff20e5b0db5a84531c7376318775ec"
     end
     on_intel do
-      url "https://github.com/aurelius15/lode/releases/download/v0.7.0/lode_0.7.0_linux_amd64.tar.gz"
-      sha256 "d687bf0fd86772bf5d39333f20aaaf3d85ac4829bdb7ce3a551c81cfc7d15d6c"
+      url "https://github.com/aurelius15/lode/releases/download/v0.8.0/lode_0.8.0_linux_amd64.tar.gz"
+      sha256 "edca4a1fe78b560c389dfa0d85b583dbac18be2691c829aa274297d4a96bcf56"
     end
   end
 
